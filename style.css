@@ -1,0 +1,23 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #0b0b0b;
+  color: #eaeaea;
+}
+
+.sidebar-main .nav-link {
+  letter-spacing: 0.14em;
+}
+
+.sidebar-main .nav-link.active {
+  background: linear-gradient(90deg, #b88b49 0%, #6f4e22 100%);
+  color: #f4efe7;
+  border-color: transparent;
+}
+
+.connect-icons a {
+  color: #c8a96a;
+}
+
+.connect-icons a:hover {
+  border-color: #c8a96a;
+}

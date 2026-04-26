@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summer Mulder | Home</title>
+  <meta name="description" content="CEO and Portfolio Architect building companies, installing systems, and sharing what works in real time.">
+  <meta property="og:title" content="Summer Mulder | Home">
+  <meta property="og:description" content="Everyone else is selling freedom. Summer is selling focus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            base: "#0B0B0B",
+            secondary: "#111111",
+            card: "#1A1A1A",
+            textMain: "#EAEAEA",
+            muted: "#A1A1A1",
+            accent: "#C8A96A",
+            borderColor: "#2A2A2A"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-base text-textMain antialiased">
+  <div class="min-h-screen lg:flex">
+    <aside class="sidebar-main fixed left-0 top-0 z-40 hidden h-screen w-[18%] min-w-[250px] max-w-[285px] border-r border-borderColor bg-[#050505] lg:flex lg:flex-col">
+      <div class="border-b border-borderColor px-7 py-8">
+        <img src="images/logo.webp" alt="SM logo" class="object-cover">
+        <p class="mt-2 text-[15px] uppercase tracking-[0.25em] text-[#d0d0d0]">Summer Mulder</p>
+      </div>
+      <nav class="flex-1 px-1 py-5">
+        <ul class="space-y-2">
+          <li><a href="index.html" class="nav-link flex items-center gap-4 border border-transparent px-5 py-4 text-[13px] font-semibold uppercase text-[#f1f1f1] hover:bg-card hover:text-accent"><i class="fa-solid fa-house text-[15px]"></i>Home</a></li>
+          <li><a href="my-story.html" class="nav-link flex items-center gap-4 border border-transparent px-5 py-4 text-[13px] font-semibold uppercase text-[#f1f1f1] hover:bg-card hover:text-accent"><i class="fa-regular fa-user text-[15px]"></i>My Story</a></li>
+          <li><a href="content.html" class="nav-link flex items-center gap-4 border border-transparent px-5 py-4 text-[13px] font-semibold uppercase text-[#f1f1f1] hover:bg-card hover:text-accent"><i class="fa-regular fa-circle-play text-[15px]"></i>Content</a></li>
+          <li><a href="systems.html" class="nav-link flex items-center gap-4 border border-transparent px-5 py-4 text-[13px] font-semibold uppercase text-[#f1f1f1] hover:bg-card hover:text-accent"><i class="fa-solid fa-layer-group text-[15px]"></i>Systems (SOS)</a></li>
+          <li><a href="contact.html" class="nav-link flex items-center gap-4 border border-transparent px-5 py-4 text-[13px] font-semibold uppercase text-[#f1f1f1] hover:bg-card hover:text-accent"><i class="fa-regular fa-envelope text-[15px]"></i>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="border-t border-borderColor px-5 py-6">
+        <p class="mb-4 text-[12px] font-semibold uppercase tracking-[0.2em] text-accent">Connect</p>
+        <div class="connect-icons flex items-center gap-2 text-[#9b9b9b]">
+          <a href="#" class="flex h-9 w-9 items-center justify-center rounded border border-borderColor hover:border-accent hover:text-accent"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="flex h-9 w-9 items-center justify-center rounded border border-borderColor hover:border-accent hover:text-accent"><i class="fa-solid fa-bookmark"></i></a>
+          <a href="#" class="flex h-9 w-9 items-center justify-center rounded border border-borderColor hover:border-accent hover:text-accent"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="flex h-9 w-9 items-center justify-center rounded border border-borderColor hover:border-accent hover:text-accent"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="flex h-9 w-9 items-center justify-center rounded border border-borderColor hover:border-accent hover:text-accent"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="fixed left-0 top-0 z-50 w-full border-b border-borderColor bg-secondary/95 lg:hidden">
+      <div class="flex items-center justify-between px-4 py-4">
+        <img src="images/logo.webp" alt="SM logo" class="rounded object-cover">
+        <button id="menuToggle" class="rounded border border-borderColor px-3 py-2 text-xs font-semibold uppercase">Menu</button>
+      </div>
+      <nav id="mobileMenu" class="hidden border-t border-borderColor px-3 py-3">
+        <ul class="space-y-2">
+          <li><a href="index.html" class="nav-link block rounded border border-transparent px-3 py-2 text-sm">Home</a></li>
+          <li><a href="my-story.html" class="nav-link block rounded border border-transparent px-3 py-2 text-sm">My Story</a></li>
+          <li><a href="content.html" class="nav-link block rounded border border-transparent px-3 py-2 text-sm">Content</a></li>
+          <li><a href="systems.html" class="nav-link block rounded border border-transparent px-3 py-2 text-sm">Systems (SOS)</a></li>
+          <li><a href="contact.html" class="nav-link block rounded border border-transparent px-3 py-2 text-sm">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <main class="w-full lg:ml-[18%] lg:w-[82%]">
+      <section class="border-b border-borderColor pt-24 md:pt-24 lg:pt-0">
+        <div class="relative min-h-[620px] overflow-hidden">
+          <img src="images/home-banner.webp" alt="Summer hero banner" class="absolute inset-0 h-full w-full object-cover">
+          <div class="absolute inset-0 bg-black/45"></div>
+          <div class="relative z-10 flex min-h-[620px] items-center px-5 md:px-8">
+            <div class="w-full max-w-[460px] bg-black/35 p-6 backdrop-blur-[1px] md:p-8">
+              <p class="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-accent">HEY, I'M</p>
+              <h1 class="text-[64px] font-black uppercase leading-[0.86] tracking-tight text-white md:text-[82px]">SUMMER<br>MULDER</h1>
+              <p class="mt-3 text-[13px] font-semibold uppercase tracking-[0.13em] text-accent">CEO. PORTFOLIO ARCHITECT. OPERATOR.</p>
+              <div class="mt-4 h-px w-20 bg-accent"></div>
+              <p class="mt-5 max-w-md text-[14px] leading-relaxed text-[#E5E5E5]">
+                I run a portfolio of home service companies through Sandbox Resources.
+                I share what I'm building, fixing, and learning in real time.
+                If you're an operator who wants better systems - you're in the right place.
+              </p>
+              <div class="mt-7 flex flex-wrap gap-2">
+                <a href="content.html" class="rounded border border-accent bg-accent px-5 py-3 text-[11px] font-bold uppercase tracking-[0.1em] text-base">View Content</a>
+                <a href="systems.html" class="rounded border border-borderColor bg-black/40 px-5 py-3 text-[11px] font-bold uppercase tracking-[0.1em] text-white hover:border-accent hover:text-accent">Explore Systems</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="border-b border-borderColor px-4 py-9 md:px-6">
+        <div class="mb-7 flex items-center justify-center gap-4">
+          <span class="h-px w-16 bg-borderColor md:w-24"></span>
+          <p class="text-center text-[20px] font-extrabold uppercase tracking-[0.2em] text-accent md:text-[24px]">What I Do</p>
+          <span class="h-px w-16 bg-borderColor md:w-24"></span>
+        </div>
+        <div class="grid gap-3 md:grid-cols-3">
+          <article class="border border-borderColor bg-card p-6">
+            <i class="fa-regular fa-cube mb-4 text-accent"></i>
+            <h3 class="text-3xl font-extrabold uppercase leading-tight">Sandbox Resources</h3>
+            <p class="mt-4 text-sm leading-relaxed text-muted">Sandbox Resources provides the operating systems and shared services behind a portfolio of home service brands.</p>
+            <a href="https://projektsandbox.com" class="mt-6 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">Visit Sandbox →</a>
+          </article>
+          <article class="border border-borderColor bg-card p-6">
+            <i class="fa-regular fa-sun mb-4 text-accent"></i>
+            <h3 class="text-3xl font-extrabold uppercase leading-tight">Systems (SOS)</h3>
+            <p class="mt-4 text-sm leading-relaxed text-muted">I'm packaging the operating systems we use inside our companies and making them available to other operators.</p>
+            <a href="systems.html" class="mt-6 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">View Systems →</a>
+          </article>
+          <article class="border border-borderColor bg-card p-6">
+            <i class="fa-regular fa-pen-to-square mb-4 text-accent"></i>
+            <h3 class="text-3xl font-extrabold uppercase leading-tight">Content (In Real Time)</h3>
+            <p class="mt-4 text-sm leading-relaxed text-muted">I write and create about what it's actually like to build, scale, and lead - without the highlight reel.</p>
+            <a href="content.html" class="mt-6 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">Explore Content →</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="border-b border-borderColor px-4 py-9 md:px-6">
+        <div class="mb-5 flex items-center justify-between">
+          <h2 class="text-3xl font-extrabold uppercase">Latest Content</h2>
+          <a href="content.html" class="text-[11px] font-bold uppercase tracking-[0.18em] text-accent">View All Content →</a>
+        </div>
+        <div class="grid gap-3 md:grid-cols-3">
+          <article class="border border-borderColor bg-card"><img src="images/banner.webp" alt="" class="h-44 w-full object-cover"><div class="p-4"><p class="text-[10px] uppercase tracking-[0.18em] text-accent">YouTube</p><h3 class="mt-2 text-[28px] font-extrabold uppercase leading-tight">Building a Portfolio of Home Service Companies</h3><a href="#" class="mt-4 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">Watch Now →</a></div></article>
+          <article class="border border-borderColor bg-card"><img src="images/hero.webp" alt="" class="h-44 w-full object-cover grayscale"><div class="p-4"><p class="text-[10px] uppercase tracking-[0.18em] text-accent">Substack</p><h3 class="mt-2 text-[28px] font-extrabold uppercase leading-tight">The Systems That Changed Everything</h3><a href="#" class="mt-4 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">Read Post →</a></div></article>
+          <article class="border border-borderColor bg-card"><img src="images/banner.webp" alt="" class="h-44 w-full object-cover"><div class="p-4"><p class="text-[10px] uppercase tracking-[0.18em] text-accent">Podcast</p><h3 class="mt-2 text-[28px] font-extrabold uppercase leading-tight">Leading Through Growth (Without Losing Yourself)</h3><a href="#" class="mt-4 inline-block text-[11px] font-bold uppercase tracking-[0.12em] text-accent">Listen Now →</a></div></article>
+        </div>
+      </section>
+
+      <section class="border-b border-borderColor bg-[url('images/quote-bg.webp')] bg-cover bg-center px-6 py-16 text-center">
+        <p class="mx-auto max-w-4xl text-5xl font-black uppercase leading-[1.05]">Everyone else is selling freedom. <span class="text-accent">I'm selling focus.</span></p>
+      </section>
+
+      <footer class="px-4 py-8 md:px-6">
+        <div class="grid gap-8 border-b border-borderColor pb-8 md:grid-cols-2 md:items-center">
+          <div>
+            <img src="images/logo.webp" alt="SM logo" class="rounded object-cover">
+            <p class="mt-3 max-w-xs text-sm text-muted">Building companies. Installing systems. Writing about all of it.</p>
+          </div>
+          <div>
+            <p class="mb-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-accent">Get My Weekly Notes</p>
+            <div class="flex">
+              <input type="email" placeholder="Enter your email" class="h-11 w-full border border-borderColor bg-base px-4 text-sm focus:border-accent focus:outline-none">
+              <button class="h-11 border border-accent bg-accent px-6 text-[11px] font-bold uppercase tracking-[0.1em] text-base">Subscribe</button>
+            </div>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 pt-5 text-xs text-muted md:flex-row md:items-center md:justify-between">
+          <div class="flex items-center gap-2">
+            <a href="#" class="border border-borderColor px-2 py-1 hover:text-accent"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="border border-borderColor px-2 py-1 hover:text-accent"><i class="fa-solid fa-rss"></i></a>
+            <a href="#" class="border border-borderColor px-2 py-1 hover:text-accent"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="border border-borderColor px-2 py-1 hover:text-accent"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" class="border border-borderColor px-2 py-1 hover:text-accent"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+          <div class="flex items-center gap-4">
+            <a href="https://projektsandbox.com" class="hover:text-accent">Sandbox Resources</a>
+            <p>© 2026 Summer Mulder. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
